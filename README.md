@@ -1,8 +1,8 @@
 # LLM Response Evaluation Portfolio
 
-A small, self-made portfolio showing how I evaluate AI assistant responses.
+A small portfolio showing how I evaluate AI assistant responses.
 
-All prompts in this repository are original. The responses are AI-generated samples created for this exercise (some contain deliberate errors to evaluate), and the ratings and notes are my own judgment. No client data, guidelines or tasks from any employer are included.
+All prompts in this repository are original. The responses are sample assistant answers prepared for this exercise (some contain deliberate errors to evaluate), and the ratings and notes are my own judgment. No client data, guidelines or tasks from any employer are included.
 
 ## What's inside
 
